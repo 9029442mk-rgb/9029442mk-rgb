@@ -90,5 +90,35 @@ A platform designed to manage and explore hackathons.
 
 ---
 
+---
+
+<div align="center">
+
+### 🧮 Result Calculator
+
+A web-based calculator project.
+
+**Technologies:** HTML · CSS · JavaScript
+
+<a href="https://github.com/9029442mk-rgb/Result-Calculator">
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-C9A875?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+<br/><br/>
+
+### 💻 Data Structures & Algorithms
+
+My coding practice and problem-solving journey.
+
+**Language:** C++
+
+<a href="https://github.com/9029442mk-rgb/DSA">
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-C9A875?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</div>
+
+---
+
 
 </div>
