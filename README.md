@@ -54,4 +54,19 @@
 ---
 
 
+---
+
+<div align="center">
+
+## ✦ GITHUB STATISTICS ✦
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=9029442mk-rgb&show_icons=true&bg_color=0D1117&title_color=D6B77A&text_color=F5E6C8&icon_color=C9A56A&border_color=C9A56A" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=9029442mk-rgb&layout=compact&bg_color=0D1117&title_color=D6B77A&text_color=F5E6C8&border_color=C9A56A" />
+
+</div>
+
+---
+
+
 </div>
