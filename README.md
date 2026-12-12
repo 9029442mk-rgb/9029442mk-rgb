@@ -1,16 +1,36 @@
-## Hi there 👋
 
-<!--
-**9029442mk-rgb/9029442mk-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# ✦ MUSKAN ✦
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Computer Science Engineering Student | Aspiring Developer
+
+*Building ideas into reality, one line of code at a time.*
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-C9A875?style=for-the-badge&logo=github&logoColor=white)](https://github.com/9029442mk-rgb)
+
+</div>
+
+---
+
+## ✧ ABOUT ME
+
+- 🎓 Computer Science Engineering Student
+- 💻 Learning C++, DSA and Web Development
+- 🚀 Interested in building real-world projects
+- 🌱 Improving my problem-solving skills every day
+- 🎯 Dream: Become a Software Engineer 
+
+---
+
+## ✧ CURRENTLY LEARNING
+
+`C++` · `Data Structures & Algorithms` · `JavaScript` · `React`
+
+---
+
+<div align="center">
+
+### ✦ BUILD • LEARN • GROW ✦
+
+</div>
