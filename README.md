@@ -72,53 +72,107 @@
 
 <div align="center">
 
-## ✦ FEATURED PROJECTS ✦
 
-### 🚀 HackMate – Hackathon Management Platform
 
-A platform designed to manage and explore hackathons.
-
-**My Role:** Frontend Development
-
-**Technologies:** React · Firebase · HTML · CSS · JavaScript
-
-<a href="https://hackmate-eaa07.web.app">
-  <img src="https://img.shields.io/badge/LIVE_DEMO-C9A875?style=for-the-badge&logo=googlechrome&logoColor=black" />
-</a>
-
-</div>
 
 ---
 
----
+<h2 align="center">✦ FEATURED PROJECTS ✦</h2>
+<p align="center">
+  <i>Things I've built, learned and explored.</i>
+</p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🚀 HackMate</h3>
+<p align="center">
+  <b>Hackathon Management Platform</b>
+</p>
+<p align="center">
+  A platform to manage and explore hackathons.
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-C9A875?style=flat-square&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Firebase-C9A875?style=flat-square&logo=firebase&logoColor=black"/>
+</p>
+<p align="center">
+  <a href="https://hackmate-eaa07.web.app">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-C9A875?style=for-the-badge&logo=googlechrome&logoColor=black"/>
+  </a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🧮 Result Calculator</h3>
+<p align="center">
+  <b>Web Calculator Project</b>
+</p>
+<p align="center">
+  A calculator built while learning web development.
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML-C9A875?style=flat-square&logo=html5&logoColor=black"/>
+  <img src="https://img.shields.io/badge/CSS-C9A875?style=flat-square&logo=css3&logoColor=black"/>
+  <img src="https://img.shields.io/badge/JavaScript-C9A875?style=flat-square&logo=javascript&logoColor=black"/>
+</p>
+<p align="center">
+  <a href="https://github.com/9029442mk-rgb/Result-Calculator">
+    <img src="https://img.shields.io/badge/VIEW_PROJECT-C9A875?style=for-the-badge&logo=github&logoColor=black"/>
+  </a>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">💻 DSA Journey</h3>
+<p align="center">
+  <b>Data Structures & Algorithms</b>
+</p>
+<p align="center">
+  My C++ coding practice and problem-solving journey.
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/C++-C9A875?style=flat-square&logo=cplusplus&logoColor=black"/>
+  <img src="https://img.shields.io/badge/DSA-C9A875?style=flat-square"/>
+</p>
+<p align="center">
+  <a href="https://github.com/9029442mk-rgb/DSA">
+    <img src="https://img.shields.io/badge/VIEW_PROJECT-C9A875?style=for-the-badge&logo=github&logoColor=black"/>
+  </a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🌌 Space Explorer</h3>
+<p align="center">
+  <b>Explore the Universe</b>
+</p>
+<p align="center">
+  An interactive space-themed website.
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML-C9A875?style=flat-square&logo=html5&logoColor=black"/>
+  <img src="https://img.shields.io/badge/CSS-C9A875?style=flat-square&logo=css3&logoColor=black"/>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/COMING_SOON-555555?style=for-the-badge"/>
+</p>
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-### 🧮 Result Calculator
-
-A web-based calculator project.
-
-**Technologies:** HTML · CSS · JavaScript
-
-<a href="https://github.com/9029442mk-rgb/Result-Calculator">
-  <img src="https://img.shields.io/badge/VIEW_PROJECT-C9A875?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-<br/><br/>
-
-### 💻 Data Structures & Algorithms
-
-My coding practice and problem-solving journey.
-
-**Language:** C++
-
-<a href="https://github.com/9029442mk-rgb/DSA">
-  <img src="https://img.shields.io/badge/VIEW_PROJECT-C9A875?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
+### ✦ BUILD • LEARN • GROW ✦
 
 </div>
 
 ---
-
-
-</div>
