@@ -33,4 +33,25 @@
 
 ### ✦ BUILD • LEARN • GROW ✦
 
+
+---
+
+<div align="center">
+
+## ✦ MY TECH STACK ✦
+
+### Programming Languages
+<img src="https://skillicons.dev/icons?i=cpp,python,js,php" />
+
+### Web Development
+<img src="https://skillicons.dev/icons?i=html,css,react" />
+
+### Database & Tools
+<img src="https://skillicons.dev/icons?i=mysql,firebase,git,github,vscode" />
+
+</div>
+
+---
+
+
 </div>
