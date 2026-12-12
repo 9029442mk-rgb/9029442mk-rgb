@@ -68,5 +68,27 @@
 
 ---
 
+---
+
+<div align="center">
+
+## ✦ FEATURED PROJECTS ✦
+
+### 🚀 HackMate – Hackathon Management Platform
+
+A platform designed to manage and explore hackathons.
+
+**My Role:** Frontend Development
+
+**Technologies:** React · Firebase · HTML · CSS · JavaScript
+
+<a href="https://hackmate-eaa07.web.app">
+  <img src="https://img.shields.io/badge/LIVE_DEMO-C9A875?style=for-the-badge&logo=googlechrome&logoColor=black" />
+</a>
+
+</div>
+
+---
+
 
 </div>
